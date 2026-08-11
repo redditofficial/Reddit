@@ -1,6 +1,5 @@
 # Reddit
 
-> **Unofficial concept repository. This repository is not affiliated with, endorsed by, or maintained by Reddit, Inc.**
 
 Reddit is a social platform organized around communities, conversation, voting, and the exchange of information. Rather than centering the experience around a single social graph, Reddit is built around thousands of topic-based spaces where people gather to discuss shared interests, ask questions, exchange advice, post media, follow events, tell stories, and participate in communities ranging from extremely broad subjects to highly specialized interests.
 
